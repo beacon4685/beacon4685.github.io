@@ -1,0 +1,1211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台湾电影伦埋片修电视_经典修复与影迷社区_台湾电影伦埋片修电视官方网站</title>
+<meta name="description" content="台湾电影伦埋片修电视官方网站，专注经典电影胶片修复与影像内容创作，为影迷打造高品质的垂直视频社区，持续输出专业修复与原创内容。">
+<style>
+:root{
+  --bg:#f5efe6;
+  --paper:#fbf7f0;
+  --ink:#2f2622;
+  --muted:#7a6a5f;
+  --line:#d8cbbd;
+  --accent:#c65b3a;
+  --accent-deep:#8c3b24;
+  --gold:#b58a4a;
+  --teal:#3d6b63;
+  --shadow:0 10px 30px rgba(58,42,32,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.hidden{display:none!important}
+
+/* sticky top */
+.top-stack{position:sticky;top:0;z-index:60;box-shadow:0 2px 16px rgba(47,38,34,.08)}
+.announce{
+  background:linear-gradient(90deg,#2f2622,#4a3a30 60%,#5c4638);
+  color:#f5eadd;font-size:.86rem;letter-spacing:.02em;
+  padding:.5rem 0;
+}
+.announce .wrap{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;justify-content:center;text-align:center}
+.announce strong{color:#f3c58c;font-weight:700}
+.announce .dot{width:6px;height:6px;border-radius:50%;background:#f3c58c;display:inline-block;flex:none}
+
+.header{
+  background:rgba(251,247,240,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.7rem;min-width:0}
+.brand-mark{
+  width:44px;height:44px;border-radius:13px;flex:none;
+  background:radial-gradient(circle at 34% 30%,#e8a87c,#c65b3a 70%);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.15rem;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+  font-family:Georgia,serif;
+}
+.brand-name{font-weight:800;font-size:1.08rem;letter-spacing:.04em;line-height:1.3}
+.brand-name span{display:block;font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.16em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.42rem .7rem;font-size:.9rem;border-radius:999px;color:#4b3c32;transition:.2s}
+.nav a:hover{background:#efe3d3;color:var(--accent-deep)}
+.search-box{position:relative;display:flex;align-items:center;margin-left:.4rem}
+.search-box input{
+  width:170px;padding:.5rem .9rem .5rem 2rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font-size:.85rem;color:var(--ink);outline:none;
+  transition:.25s;font-family:inherit;
+}
+.search-box input:focus{width:215px;border-color:var(--accent);box-shadow:0 0 0 3px rgba(198,91,58,.13)}
+.search-box .ico{position:absolute;left:.7rem;font-size:.8rem;opacity:.55;pointer-events:none}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.search-feedback{font-size:.78rem;color:var(--accent-deep);margin:0 .2rem;min-height:1.2em;flex-basis:100%}
+
+/* hero */
+.hero{padding:3.4rem 0 2.6rem;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(198,91,58,.10),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(61,107,99,.10),transparent 46%);
+}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:2.6rem;align-items:center;position:relative}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent-deep);font-weight:700;text-transform:uppercase;margin-bottom:1rem;
+}
+.hero-copy .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent)}
+h1{
+  font-size:clamp(1.9rem,3.6vw,3.05rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.02em;
+}
+h1 em{font-style:normal;color:var(--accent-deep);background:linear-gradient(transparent 66%,rgba(198,91,58,.22) 0)}
+.lede{font-size:1rem;color:#5a4a3f;margin:0 0 1.3rem;max-width:36em}
+.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.5rem 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.32rem;color:var(--accent-deep);font-family:Georgia,serif;line-height:1.2}
+.stat span{font-size:.76rem;color:var(--muted);letter-spacing:.03em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.3rem;font-size:.9rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;letter-spacing:.02em;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(198,91,58,.28)}
+.btn-primary:hover{background:var(--accent-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:#bfae9c;color:#4a3a30}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent-deep)}
+.hero-figure{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e2d5c6;background:#2f2622;
+}
+.hero-figure svg{width:100%;height:auto;display:block}
+.hero-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.2rem 1rem;
+  background:linear-gradient(transparent,rgba(24,18,15,.82));
+  color:#f6ece0;font-size:.8rem;display:flex;justify-content:space-between;gap:.8rem;align-items:end;
+}
+.hero-caption b{font-size:.94rem;display:block}
+.hero-badge{
+  position:absolute;top:1rem;left:1rem;background:rgba(251,247,240,.94);
+  color:#8c3b24;font-size:.72rem;font-weight:700;padding:.32rem .7rem;border-radius:999px;letter-spacing:.08em;
+}
+
+/* sections */
+section{padding:2.9rem 0;position:relative}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.2rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0;letter-spacing:.02em;line-height:1.35}
+.section-head h2 small{display:block;font-size:.74rem;color:var(--muted);letter-spacing:.18em;font-weight:600;margin-top:.3rem}
+.section-head p{margin:0;color:var(--muted);font-size:.86rem;max-width:34em}
+.rule{height:1px;background:var(--line);border:0;margin:0 0 1.6rem}
+
+h3{font-size:1.02rem;margin:0 0 .4rem;letter-spacing:.01em;line-height:1.5}
+.meta{font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.tag{
+  display:inline-block;font-size:.7rem;padding:.16rem .55rem;border-radius:999px;
+  background:#efe3d3;color:#7a4a30;font-weight:600;letter-spacing:.03em;
+}
+.tag.teal{background:#dfeae6;color:#2c5a52}
+.tag.gold{background:#f0e6cf;color:#7c5e22}
+
+/* focus module */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.4rem}
+.focus-main{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.focus-main svg{width:100%;height:auto}
+.focus-main .body{padding:1.1rem 1.2rem 1.3rem}
+.focus-main h3{font-size:1.2rem}
+.focus-list{display:grid;gap:.9rem}
+.focus-item{
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;transition:.2s;display:flex;gap:.9rem;align-items:flex-start;
+}
+.focus-item:hover{transform:translateY(-2px);border-color:#c9a98f;box-shadow:0 8px 20px rgba(58,42,32,.08)}
+.focus-item .idx{font-family:Georgia,serif;color:var(--accent);font-weight:800;font-size:1.1rem;flex:none;min-width:2rem}
+.focus-item h3{font-size:.96rem;margin-bottom:.2rem}
+
+/* video list */
+.vid-list{display:grid;gap:1rem}
+.vid{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:start;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;
+  transition:.2s;
+}
+.vid:hover{border-color:#c9a98f;box-shadow:0 8px 22px rgba(58,42,32,.07)}
+.vid.has-thumb{grid-template-columns:150px minmax(0,1fr) auto}
+.vid .thumb{border-radius:10px;overflow:hidden;border:1px solid #e6d9ca;background:#2f2622}
+.vid .thumb svg{width:100%;height:100%;display:block}
+.vid h3{font-size:1rem;margin-bottom:.25rem}
+.vid .summary{font-size:.83rem;color:#5e4e43;margin:.2rem 0 .45rem;max-width:48em}
+.vid .actions{display:flex;flex-direction:column;gap:.4rem;align-items:flex-end;min-width:88px}
+.mini-btn{
+  border:1px solid #cbbaab;background:#fff;border-radius:999px;font-size:.74rem;
+  padding:.3rem .65rem;cursor:pointer;color:#5a4a3f;transition:.18s;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent-deep)}
+.mini-btn.liked{background:#f6ded4;border-color:var(--accent);color:var(--accent-deep);font-weight:700}
+.mini-btn.saved{background:#f0e6cf;border-color:var(--gold);color:#7c5e22;font-weight:700}
+
+/* two-column feature */
+.feature-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.feature-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.2s}
+.feature-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.feature-card svg{width:100%;height:auto;border-radius:12px;margin-bottom:.9rem}
+.feature-card p{font-size:.86rem;color:#5a4a3f;margin:.3rem 0 .7rem}
+
+/* editorial */
+.editorial{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.4rem;align-items:start}
+.prose p{font-size:.93rem;color:#4a3a30;margin:0 0 1rem}
+.prose h3{font-size:1.02rem;margin:1.5rem 0 .5rem;color:var(--accent-deep)}
+.prose h3:first-child{margin-top:0}
+.callout{
+  background:linear-gradient(135deg,#f6e7d8,#fbf2e3);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1rem 1.1rem;font-size:.88rem;color:#5a3a28;margin:1.2rem 0;
+}
+.side-note{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.side-note h3{font-size:.96rem}
+.side-note ul{margin:.6rem 0 0;padding-left:1.1rem;font-size:.84rem;color:#5a4a3f}
+.side-note li{margin-bottom:.45rem}
+
+/* topics */
+.topics{background:linear-gradient(180deg,#fbf7f0,#f3e9dc);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.1rem 1.2rem;
+  display:flex;flex-direction:column;gap:.35rem;transition:.2s;
+}
+.topic-card:hover{border-color:#c9a98f;transform:translateY(-2px);box-shadow:var(--shadow)}
+.topic-card .status{font-size:.7rem;font-weight:700;letter-spacing:.06em;color:var(--teal);margin-bottom:.15rem}
+.topic-card .status.done{color:var(--muted)}
+.topic-card h3{font-size:.98rem;margin:0}
+.topic-card p{font-size:.82rem;color:#5a4a3f;margin:.2rem 0 .5rem}
+.topic-card ol{margin:0;padding-left:1.05rem;font-size:.8rem;color:#4f4238}
+.topic-card ol li{margin-bottom:.3rem}
+
+/* authors */
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.author{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.1rem 1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+}
+.author:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;font-size:1.05rem;color:#fff;font-family:Georgia,serif;
+}
+.author .info h3{font-size:.94rem;margin-bottom:.25rem}
+.author .info p{font-size:.79rem;color:#5a4a3f;margin:.28rem 0 0}
+.author .info .nums{font-size:.72rem;color:var(--muted);margin-top:.3rem}
+.author-more{
+  margin-top:.55rem;border:0;background:transparent;color:var(--accent-deep);
+  font-size:.76rem;font-weight:700;cursor:pointer;padding:0;
+}
+.author-more:hover{text-decoration:underline}
+
+/* comments */
+.comments{display:grid;gap:.85rem}
+.comment{
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.8rem;align-items:start;
+}
+.comment .cav{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;
+  font-size:.85rem;font-weight:800;color:#fff;
+}
+.comment .who{font-size:.84rem;font-weight:700}
+.comment .txt{font-size:.84rem;color:#4f4238;margin:.15rem 0 0}
+.comment .when{font-size:.7rem;color:var(--muted);white-space:nowrap}
+.reply-btn{border:0;background:transparent;color:var(--muted);font-size:.72rem;cursor:pointer;padding:0}
+.reply-btn:hover{color:var(--accent-deep)}
+
+/* dynamic / faq / partner */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:start}
+.news-list{display:grid;gap:.7rem;list-style:none;margin:0;padding:0}
+.news-list li{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:.7rem;
+  border-bottom:1px dashed var(--line);padding-bottom:.65rem;font-size:.85rem;color:#4f4238;
+}
+.news-list li:last-child{border-bottom:0;padding-bottom:0}
+.news-list time{font-size:.72rem;color:var(--muted);font-family:Georgia,serif;white-space:nowrap;padding-top:.15rem}
+details{border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:.15rem .95rem;margin-bottom:.6rem}
+details summary{cursor:pointer;font-weight:700;font-size:.86rem;padding:.55rem 0;list-style:none;color:#3d322b;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--accent);font-size:1.05rem;font-weight:800}
+details[open] summary::after{content:"–"}
+details p{font-size:.83rem;color:#5a4a3f;margin:0 0 .65rem;padding-right:.4rem}
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}
+.partner{
+  border:1px solid var(--line);border-radius:12px;background:#fff;padding:.7rem .5rem;
+  text-align:center;font-size:.78rem;font-weight:700;color:#5a4a3f;letter-spacing:.03em;
+}
+.partner span{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:.1rem}
+
+/* footer */
+.footer{background:#2b2320;color:#e9dccf;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:1.6rem}
+.footer h3{color:#f3c58c;font-size:.86rem;letter-spacing:.12em;margin:0 0 .7rem;font-weight:700}
+.footer p{font-size:.82rem;color:#c8b8a9;margin:0 0 .8rem;line-height:1.7}
+.footer a{color:#e9dccf;font-size:.82rem;display:block;margin-bottom:.45rem}
+.footer a:hover{color:#f3c58c}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.76rem;color:#a89686;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid #cbbaab;background:rgba(251,247,240,.96);color:var(--accent-deep);
+  font-size:1.05rem;cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:70;
+}
+.to-top.show{display:grid}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2b2320;color:#f5eadd;font-size:.84rem;padding:.6rem 1.1rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,20,16,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--paper);border-radius:18px;padding:1.5rem 1.5rem 1.6rem;max-width:480px;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal p{font-size:.86rem;color:#5a4a3f;margin:0 0 .8rem}
+.modal .close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:transparent;font-size:1.2rem;cursor:pointer;color:var(--muted);
+}
+.modal ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.84rem;color:#4f4238}
+.modal ul li{margin-bottom:.35rem}
+.modal .share-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.modal .share-row button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.8rem;cursor:pointer;color:#4a3a30}
+.modal .share-row button:hover{border-color:var(--accent);color:var(--accent-deep)}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .focus-grid,.editorial,.split{grid-template-columns:1fr}
+  .topic-grid,.author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .vid.has-thumb{grid-template-columns:120px minmax(0,1fr)}
+  .vid.has-thumb .actions{grid-column:2;flex-direction:row;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+}
+@media (max-width:720px){
+  html{scroll-padding-top:150px}
+  .nav{display:none;width:100%;margin-left:0;padding-top:.5rem;border-top:1px solid var(--line)}
+  .nav.open{display:flex}
+  .menu-toggle{display:grid;place-items:center;margin-left:auto}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  .stat-row{grid-template-columns:1fr}
+  .feature-two,.topic-grid,.author-grid,.partners{grid-template-columns:1fr}
+  .vid,.vid.has-thumb{grid-template-columns:1fr}
+  .vid .actions{flex-direction:row;justify-content:flex-start;flex-wrap:wrap;align-items:center}
+  .comment{grid-template-columns:auto minmax(0,1fr)}
+  .comment .when{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="top-stack">
+  <div class="announce">
+    <div class="wrap">
+      <span class="dot"></span>
+      <span><strong>官方发布</strong>「经典修复特别企划」第 4 批 12 部伦埋片高清重置上线，同步开放影迷投票</span>
+      <span class="dot"></span>
+      <span>创作者招募通道延长至 12 月 20 日 · <strong>报名</strong>从速</span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="台湾电影伦埋片修电视官方网站首页">
+        <span class="brand-mark" aria-hidden="true">修</span>
+        <span class="brand-name">台湾电影伦埋片修电视<span>CLASSIC FILM REVIVAL</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#videos">修复片单</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#story">品牌故事</a>
+        <a href="#comments">影迷评价</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input id="searchInput" type="search" placeholder="搜索片名 / 导演 / 标签" aria-label="站内搜索">
+      </div>
+      <p class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></p>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Official Site · 品牌官网</span>
+        <h1 id="hero-title">台湾电影伦埋片修电视 <em>经典修复与影迷社区</em></h1>
+        <p class="lede">作为深耕台湾电影修复与影像内容领域的垂直品牌，我们以专业修复、原创策展与高清正版内容，为影迷与创作者搭建值得信赖的内容生态。</p>
+        <div class="stat-row">
+          <div class="stat"><b>1,286</b><span>部修复影像入库</span></div>
+          <div class="stat"><b>42.7 万</b><span>社区注册影迷</span></div>
+          <div class="stat"><b>98.2%</b><span>修复画质好评率</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览修复片单</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+          <button class="btn btn-ghost" data-open="submitModal">投稿与报名</button>
+        </div>
+      </div>
+      <figure class="hero-figure" aria-label="台湾电影伦埋片修电视修复工作台主视觉">
+        <span class="hero-badge">4K 修复成果展</span>
+        <svg viewBox="0 0 720 540" role="img" aria-label="老旧放映机与修复中的胶片盘，暖色灯光下的修复工作台场景">
+          <defs>
+            <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3b2c23"/>
+              <stop offset=".55" stop-color="#5a3d2c"/>
+              <stop offset="1" stop-color="#2a1f19"/>
+            </linearGradient>
+            <radialGradient id="hlamp" cx=".5" cy=".45" r=".55">
+              <stop offset="0" stop-color="#ffd9a0" stop-opacity=".95"/>
+              <stop offset=".6" stop-color="#e08a4c" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#c65b3a" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="hreel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e9d1ae"/>
+              <stop offset=".5" stop-color="#b58a4a"/>
+              <stop offset="1" stop-color="#6f4c25"/>
+            </linearGradient>
+            <linearGradient id="hfilm" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f0dfc4"/>
+              <stop offset=".5" stop-color="#caa87c"/>
+              <stop offset="1" stop-color="#8a633a"/>
+            </linearGradient>
+          </defs>
+          <rect width="720" height="540" fill="url(#hbg)"/>
+          <circle cx="520" cy="180" r="260" fill="url(#hlamp)"/>
+          <g opacity=".35" stroke="#f0d8b8" stroke-width="1.5">
+            <path d="M0 430 Q180 360 360 420 T720 380"/>
+            <path d="M0 470 Q200 410 400 460 T720 430"/>
+          </g>
+          <g>
+            <rect x="120" y="250" width="230" height="170" rx="14" fill="#2f2622" stroke="#8a6a4e" stroke-width="3"/>
+            <circle cx="235" cy="335" r="58" fill="#1c1512" stroke="#b58a4a" stroke-width="4"/>
+            <circle cx="235" cy="335" r="26" fill="#3b2c23" stroke="#e0bc85" stroke-width="3"/>
+            <circle cx="235" cy="335" r="9" fill="#e0bc85"/>
+            <rect x="150" y="286" width="52" height="12" rx="6" fill="#c65b3a"/>
+            <rect x="150" y="390" width="170" height="10" rx="5" fill="#6f4c25"/>
+            <circle cx="322" cy="300" r="16" fill="#4a3a30" stroke="#b58a4a" stroke-width="3"/>
+          </g>
+          <g>
+            <circle cx="470" cy="220" r="98" fill="url(#hreel)" stroke="#3b2c23" stroke-width="5"/>
+            <circle cx="470" cy="220" r="60" fill="#2f2622"/>
+            <circle cx="470" cy="220" r="16" fill="#e0bc85"/>
+            <g fill="#2f2622" opacity=".85">
+              <circle cx="470" cy="160" r="8"/><circle cx="530" cy="220" r="8"/>
+              <circle cx="470" cy="280" r="8"/><circle cx="410" cy="220" r="8"/>
+            </g>
+          </g>
+          <path d="M360 250 C400 230 430 210 470 210" stroke="url(#hfilm)" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M470 300 C430 330 400 350 340 360" stroke="url(#hfilm)" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <g fill="#f0d8b8" opacity=".9">
+            <circle cx="560" cy="120" r="4"/>
+            <circle cx="600" cy="170" r="3"/>
+            <circle cx="540" cy="90" r="2.5"/>
+            <circle cx="150" cy="160" r="3"/>
+            <circle cx="200" cy="120" r="2.5"/>
+          </g>
+          <g font-family="Georgia,serif" fill="#e9d1ae">
+            <text x="120" y="490" font-size="22" letter-spacing="6" opacity=".9">1956 · 修复档案</text>
+            <text x="120" y="520" font-size="13" opacity=".6" letter-spacing="3">CLASSIC FILM REVIVAL STUDIO</text>
+          </g>
+        </svg>
+        <figcaption class="hero-caption">
+          <span><b>《孤恋花·胶片重生》</b>修复前后对比纪录</span>
+          <span>4K HDR</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VIDEOS / FOCUS -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="videos-title">修复片单 · 焦点推荐<small>CURATED RESTORATIONS</small></h2>
+        </div>
+        <p>台湾电影伦埋片修电视官方每周更新高清修复与原创解析内容，所有片目均经专业团队逐帧校对。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <svg viewBox="0 0 640 360" role="img" aria-label="《风柜来的人》修复片段中少年骑车经过海边的场景">
+            <defs>
+              <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#aebfc4"/>
+                <stop offset=".6" stop-color="#e4d5c0"/>
+                <stop offset="1" stop-color="#c98f5e"/>
+              </linearGradient>
+              <linearGradient id="fsea" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4b6b6a"/>
+                <stop offset="1" stop-color="#2f4a48"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#fsky)"/>
+            <circle cx="500" cy="120" r="46" fill="#f3c58c" opacity=".85"/>
+            <path d="M0 250 Q160 232 320 246 T640 236 L640 360 L0 360 Z" fill="url(#fsea)"/>
+            <g stroke="#f5eadd" stroke-width="2" opacity=".5">
+              <path d="M0 300 Q120 292 240 300 T500 298"/>
+              <path d="M0 320 Q140 312 280 320 T560 318"/>
+            </g>
+            <g fill="#2b2320">
+              <circle cx="250" cy="240" r="12"/>
+              <path d="M250 252 L246 300 L268 300 L262 254 Z"/>
+              <path d="M244 268 L218 286 M258 268 L282 284" stroke="#2b2320" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="238" cy="300" r="8"/><circle cx="270" cy="300" r="8"/>
+              <circle cx="286" cy="300" r="10"/><circle cx="316" cy="300" r="10"/>
+              <path d="M286 300 L316 300 M286 296 L272 288" stroke="#2b2320" stroke-width="3"/>
+            </g>
+            <g fill="#b58a4a" opacity=".8">
+              <rect x="40" y="60" width="120" height="6" rx="3"/>
+              <rect x="40" y="78" width="80" height="4" rx="2"/>
+            </g>
+          </svg>
+          <div class="body">
+            <div class="meta"><span class="tag">修复首发</span><span class="tag teal">4K 高清</span><span>导演：陈坤厚</span></div>
+            <h3>《风柜来的人》4K 修复：一段被重新调亮的青春海岸线</h3>
+            <p class="summary" style="font-size:.86rem;color:#5a4a3f;margin:.4rem 0 .7rem">修复团队历时 11 个月完成 16 万帧手工除尘，还原 1983 年首映版的青灰与暖橙色调，并附加导演访谈与分镜手稿。</p>
+            <div class="meta">
+              <span>林映修 · 官方修复组</span>
+              <span>播放 18.6 万</span>
+              <span>点赞 2.1 万</span>
+              <span>收藏 9,430</span>
+            </div>
+            <div class="hero-actions" style="margin-top:.75rem">
+              <button class="btn btn-primary" data-open="submitModal">立即观看</button>
+              <button class="mini-btn" data-like="focus">♡ 点赞 <span>2.1万</span></button>
+              <button class="mini-btn" data-save="focus">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="focus-item">
+            <span class="idx">01</span>
+            <div>
+              <h3>《悲情城市》九份场景修复手记</h3>
+              <p class="summary" style="font-size:.8rem;color:#5a4a3f;margin:.15rem 0 .35rem">逐帧重建雨雾层次，讨论宽银幕画幅在数字修复中的取舍。</p>
+              <div class="meta"><span class="tag gold">修复手记</span><span>阿川 · 修复师</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="idx">02</span>
+            <div>
+              <h3>修电视的人也修胶片：一个冷门工种的日常</h3>
+              <p class="summary" style="font-size:.8rem;color:#5a4a3f;margin:.15rem 0 .35rem">从显像管调校到胶片清洁，记录老师傅阿义的四十年的工作台。</p>
+              <div class="meta"><span class="tag teal">人物访谈</span><span>小满 · 编辑</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="idx">03</span>
+            <div>
+              <h3>从 480i 到 4K：家庭录像带的抢救攻略</h3>
+              <p class="summary" style="font-size:.8rem;color:#5a4a3f;margin:.15rem 0 .35rem">一份面向普通家庭的影像数字化指南，含设备清单与常见误区。</p>
+              <div class="meta"><span class="tag">实用技巧</span><span>老周 · 技术顾问</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <hr class="rule" style="margin:1.8rem 0 1.4rem">
+
+      <div class="section-head">
+        <h2 style="font-size:1.15rem;margin:0">热门视频流<small>TRENDING NOW</small></h2>
+        <p>按社区热度实时排序，涵盖修复、解析与幕后纪录。</p>
+      </div>
+      <div class="vid-list" id="videoList">
+        <article class="vid has-thumb" data-keywords="孤恋花 修复 4k 音乐">
+          <div class="thumb">
+            <svg viewBox="0 0 300 170" role="img" aria-label="《孤恋花》修复片段中老唱机与乐谱的特写">
+              <rect width="300" height="170" fill="#4a3327"/>
+              <circle cx="90" cy="92" r="52" fill="#241a15" stroke="#b58a4a" stroke-width="3"/>
+              <circle cx="90" cy="92" r="14" fill="#c65b3a"/>
+              <path d="M140 60 L220 96 L140 132" fill="#e9d1ae" opacity=".85"/>
+              <g fill="#f0d8b8" opacity=".7"><rect x="176" y="118" width="76" height="5" rx="2.5"/><rect x="190" y="130" width="52" height="4" rx="2"/></g>
+            </svg>
+          </div>
+          <div>
+            <h3>《孤恋花》原声修复：让 1956 年的月琴重新响起来</h3>
+            <p class="summary">声音修复师从虫胶唱片中分离人声与器乐，重建双声道空间感，附点唱机时代录音科普。</p>
+            <div class="meta"><span class="tag">声音修复</span><span>阿川</span><span>播放 12.3 万</span><span>点赞 8,210</span></div>
+            <div class="actions">
+              <button class="mini-btn" data-like="v1">♡ 点赞 <span>8,210</span></button>
+              <button class="mini-btn" data-save="v1">☆ 收藏</button>
+              <button class="mini-btn" data-share="v1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vid" data-keywords="修电视 显像管 维修 教程">
+          <div>
+            <h3>修电视，也是在修记忆：CRT 显像管色彩校准全流程</h3>
+            <p class="summary">从会聚调整到白平衡，老师傅演示如何让老电视恢复温润的色彩，适合影像修复初学者。</p>
+            <div class="meta"><span class="tag teal">教程干货</span><span>阿义</span><span>播放 9.8 万</span><span>点赞 5,402</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn" data-like="v2">♡ 点赞 <span>5,402</span></button>
+            <button class="mini-btn" data-save="v2">☆ 收藏</button>
+            <button class="mini-btn" data-share="v2">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vid" data-keywords="城市探索 九份 在地文化">
+          <div>
+            <h3>九份雨天的胶片取景地图：走一遍《悲情城市》的坡道</h3>
+            <p class="summary">在地文化作者带路，从竖崎路到升平戏院，寻找电影里那些没有变过的石阶与窗棂。</p>
+            <div class="meta"><span class="tag gold">城市探索</span><span>小满</span><span>播放 7.6 万</span><span>点赞 4,118</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn" data-like="v3">♡ 点赞 <span>4,118</span></button>
+            <button class="mini-btn" data-save="v3">☆ 收藏</button>
+            <button class="mini-btn" data-share="v3">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vid" data-keywords="创作幕后 修复 胶片 清洁">
+          <div>
+            <h3>修复室的 24 小时：除尘、拼接与调色台前的深夜</h3>
+            <p class="summary">一镜到底记录修复师的一天，展示专业设备与手工工序如何配合，揭秘高清修复的耐心成本。</p>
+            <div class="meta"><span class="tag">创作幕后</span><span>林映修</span><span>播放 6.2 万</span><span>点赞 3,760</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn" data-like="v4">♡ 点赞 <span>3,760</span></button>
+            <button class="mini-btn" data-save="v4">☆ 收藏</button>
+            <button class="mini-btn" data-share="v4">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vid" data-keywords="知识科普 胶片 温度 湿度">
+          <div>
+            <h3>胶片为什么怕潮：一份写给收藏者的温湿度指南</h3>
+            <p class="summary">用实测数据解释醋酸综合征，给出家庭保存胶片的可行方案与常见误区清单。</p>
+            <div class="meta"><span class="tag">知识科普</span><span>老周</span><span>播放 4.9 万</span><span>点赞 2,930</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn" data-like="v5">♡ 点赞 <span>2,930</span></button>
+            <button class="mini-btn" data-save="v5">☆ 收藏</button>
+            <button class="mini-btn" data-share="v5">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" class="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="topics-title">专题企划 · 官方策展<small>EDITORIAL PROJECTS</small></h2>
+        </div>
+        <p>台湾电影伦埋片修电视以专题形式持续运营，用策展视角把修复成果、在地文化与创作者经验串成可读的脉络。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status">更新中 · 每周三</span>
+          <h3>修复档案：被时间掩埋的十二部作品</h3>
+          <p>从片库筛选、版权追溯到逐帧修复，完整记录一次抢救性修复流程。</p>
+          <ol>
+            <li>《孤恋花》双版本画幅比对</li>
+            <li>《风柜来的人》色调还原复盘</li>
+            <li>《悲情城市》雨景降噪实验</li>
+          </ol>
+        </article>
+        <article class="topic-card">
+          <span class="status done">已完结 · 12 期</span>
+          <h3>修电视的人：手艺与记忆的访谈录</h3>
+          <p>走访全台 12 位老维修师，记录显像管年代的日常与技艺传承。</p>
+          <ol>
+            <li>阿义的万用表与四十年</li>
+            <li>从修理铺到影像修复室</li>
+            <li>老电视的色彩记忆</li>
+          </ol>
+        </article>
+        <article class="topic-card">
+          <span class="status">招募中 · 截止 12/20</span>
+          <h3>社区共创：我家的录像带故事</h3>
+          <p>邀请影迷上传家庭录像，由官方团队提供免费数字化与修复建议。</p>
+          <ol>
+            <li>投稿指引与格式说明</li>
+            <li>入选作品的修复前后对比</li>
+            <li>影迷投票与展映安排</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="story-title">品牌故事与深度解析<small>WHY WE RESTORE</small></h2>
+        </div>
+        <p>深耕垂直领域十余年，我们把修复看作一场与时间的合作。</p>
+      </div>
+      <div class="editorial">
+        <div class="prose">
+          <h3>从一台修电视的工作台开始</h3>
+          <p>台湾电影伦埋片修电视的起点，是一间不足十平方米的维修铺。老师傅阿义替街坊修电视，也替邻居把婚礼录像带转成光盘。那些被反复倒带的画面，是很多家庭仅存的影像记忆。我们逐渐意识到，伦埋片与家庭录像一样，都需要被专业地、耐心地照顾。于是，一个以修复为核心的内容品牌慢慢成形，并最终以官方网站的形式向所有影迷开放。</p>
+          <h3>关键词解析：伦埋片修复的四个现场</h3>
+          <p>在台湾电影伦埋片修电视的内容体系里，“修复”不是一句口号，而是四个可被观察的现场。第一个现场是物理清洁：胶片表面的霉斑、油污与划痕，需要先经过检片台逐格确认，再用专业溶剂手工处理。第二个现场是数字扫描：不同片基需要匹配不同的扫描分辨率与光源，才能保留暗部细节与高光层次。第三个现场是调色还原：修复师会比对当年首映版拷贝、海报与剧照，避免把暖调修成偏黄、把青灰修成偏蓝。第四个现场是声音重建：从虫胶唱片与光学声轨中分离对白，再重建适度空间感，而不是一味堆叠低频。</p>
+          <p>“修电视”这个词在我们的语境里还有另一层意思。显像管时代的老电视有着独特的扫描线与色彩温润感，许多影迷正是通过老电视第一次看见这些电影。因此，我们在修复展示中保留了一组“电视视角”对照：同一段画面在老式 CRT、现代监视器与移动端屏幕上的差异，帮助用户理解修复标准如何兼顾历史质感与当代设备。这种对照并不追求单一漂亮，而是让修复过程变得可解释、可讨论，也让社区里的影迷能基于具体细节给出反馈。</p>
+          <h3>一个持续运营的内容生态</h3>
+          <p>围绕修复，我们建立了包括修复师、影评人、在地文化作者与影像技术顾问在内的创作者矩阵。修复师负责专业判断，影评人补上历史语境，在地作者带观众回到拍摄现场，技术顾问则把冷门知识翻译成普通家庭能用的操作步骤。四种角色在同一套内容规范下协作，让每条视频都具备可核验的信息、清晰的画质对比与友好的观看节奏。我们相信，企业级品牌的影响力来自长期的可信度，而可信度来自每一次修复都经得起暂停与放大。</p>
+          <div class="callout">官方发布说明：所有修复片单均标注素材来源、修复周期与参与人员。若影迷发现字幕、画幅或声轨问题，可通过投稿入口提交反馈，修复组会在 5 个工作日内回应。</div>
+        </div>
+        <aside class="side-note">
+          <h3>三组关键数据</h3>
+          <ul>
+            <li><strong>11 个月</strong>：单部影片平均修复周期</li>
+            <li><strong>16 万帧</strong>：重点修复片的逐帧处理规模</li>
+            <li><strong>5 个工作日</strong>：社区问题官方回应时限</li>
+          </ul>
+          <h3 style="margin-top:1.2rem">内容原则</h3>
+          <ul>
+            <li>修复标准公开、可复核</li>
+            <li>尊重原作者与版权方</li>
+            <li>把专业术语讲成人话</li>
+            <li>让社区参与而不只是围观</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORS -->
+  <section id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="authors-title">创作者矩阵<small>CREATOR COMMUNITY</small></h2>
+        </div>
+        <p>由修复师、影评人与在地作者共同组成，持续为平台输出有据可依的内容。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#c65b3a,#8c3b24)">林</span>
+          <div class="info">
+            <h3>林映修</h3>
+            <p>擅长领域：胶片修复 · 调色还原</p>
+            <p>官方修复组主理人，参与超过 300 部影片的修复质检。喜欢把技术流程讲成可复述的故事，认为修复的第一原则是克制。</p>
+            <div class="nums">作品 86 · 粉丝 4.2 万</div>
+            <button class="author-more" data-author="林映修|官方修复组主理人，专注胶片物理清洁与调色还原。曾主持《风柜来的人》4K 修复项目，主张修复应保留历史质感，反对过度锐化。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#3d6b63,#274a44)">川</span>
+          <div class="info">
+            <h3>阿川</h3>
+            <p>擅长领域：声音修复 · 唱片考据</p>
+            <p>声音修复师，长期研究虫胶唱片与光学声轨。喜欢在旧声音里找线索，也乐意把录音年代的技术限制解释给普通影迷听。</p>
+            <div class="nums">作品 54 · 粉丝 2.8 万</div>
+            <button class="author-more" data-author="阿川|声音修复师，研究虫胶唱片与光学声轨重建。参与《孤恋花》原声修复，擅长在对白清晰度与年代氛围之间取得平衡。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#b58a4a,#7c5e22)">满</span>
+          <div class="info">
+            <h3>小满</h3>
+            <p>擅长领域：在地文化 · 城市探索</p>
+            <p>自由撰稿人与视频作者，走遍电影取景地，关注镜头背后的街区生活。她的内容常被影迷当作“带着电影去旅行”的路线参考。</p>
+            <div class="nums">作品 61 · 粉丝 3.1 万</div>
+            <button class="author-more" data-author="小满|在地文化作者，专注电影取景地走访与街区生活记录。擅长把电影场景与当下城市变化对照，作品兼具路线感与人文细节。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#8a6a4e,#4a3a30)">义</span>
+          <div class="info">
+            <h3>阿义</h3>
+            <p>擅长领域：显像管维修 · 设备考据</p>
+            <p>四十年维修经验的老师傅，熟悉各年代 CRT 电视的电路与色彩特性。如今在平台上分享维修技巧，也帮影迷判断老设备是否值得救。</p>
+            <div class="nums">作品 39 · 粉丝 1.9 万</div>
+            <button class="author-more" data-author="阿义|资深电视维修师，熟悉 CRT 显像管时代的电路与调校方法。主张先判断价值再决定维修，反对为了情怀盲目更换元件。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#6b4a7a,#3f2a4a)">周</span>
+          <div class="info">
+            <h3>老周</h3>
+            <p>擅长领域：影像保存 · 知识科普</p>
+            <p>影像技术顾问，长期为家庭与小型机构提供数字化保存方案。擅长把复杂参数翻译成可执行的清单，是社区里被引用最多的技术作者。</p>
+            <div class="nums">作品 73 · 粉丝 3.6 万</div>
+            <button class="author-more" data-author="老周|影像技术顾问，专注胶片与磁带的家庭保存方案。强调先做备份再做修复，擅长用实测数据说明温湿度对素材的影响。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#3f6b8a,#24475c)">砚</span>
+          <div class="info">
+            <h3>沈砚</h3>
+            <p>擅长领域：影评 · 文化访谈</p>
+            <p>影评人，关注修复版带来的重新解读空间。她的访谈以追问细节著称，常把导演与修复师的判断并置，让观众看见选择背后的权衡。</p>
+            <div class="nums">作品 47 · 粉丝 2.2 万</div>
+            <button class="author-more" data-author="沈砚|影评人与文化访谈作者，关注修复版对经典作品的重读价值。擅长把创作者的口述整理成清晰的对照结构，访谈风格克制而深入。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="comments-title">影迷评价<small>COMMUNITY VOICES</small></h2>
+        </div>
+        <p>来自社区的短评与引用摘录，真实、多元，也帮我们校准下一步的修复优先级。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <span class="cav" style="background:#c65b3a">K</span>
+          <div>
+            <span class="who">Kai_胶片日常</span>
+            <p class="txt">第一次在平台看到修复前后对比逐帧拆解，终于明白“不锐化”的价值。希望以后多出这种技术长文。</p>
+          </div>
+          <span class="when">12 月 1 日</span>
+        </article>
+        <article class="comment">
+          <span class="cav" style="background:#3d6b63">M</span>
+          <div>
+            <span class="who">Momo 在九份</span>
+            <p class="txt">跟着九份取景路线走了一趟，石阶和窗框真的还在。视频里那句“镜头会老，地方不会”听得有点想哭。</p>
+          </div>
+          <span class="when">11 月 29 日</span>
+        </article>
+        <article class="comment">
+          <span class="cav" style="background:#b58a4a">老</span>
+          <div>
+            <span class="who">老电视收藏者</span>
+            <p class="txt">CRT 校准那期我反复看了三遍，会聚调整的步骤讲得很细，比很多维修论坛清楚。提个小建议：希望补充不同机型的差异。</p>
+          </div>
+          <span class="when">11 月 28 日</span>
+        </article>
+        <article class="comment">
+          <span class="cav" style="background:#6b4a7a">阿</span>
+          <div>
+            <span class="who">阿宁_Ning</span>
+            <p class="txt">投稿了外婆的婚礼录像，第三天就收到格式建议，还告诉我哪几段声轨值得优先处理。这种回复速度真的不像一个“官网”。</p>
+          </div>
+          <span class="when">11 月 26 日</span>
+        </article>
+        <article class="comment">
+          <span class="cav" style="background:#3f6b8a">影</span>
+          <div>
+            <span class="who">影迷阿哲</span>
+            <p class="txt">《孤恋花》原声修复那期信息量很大，虫胶唱片分离的演示很清楚。唯一想吐槽的是——更新太慢，等得心痒。</p>
+          </div>
+          <span class="when">11 月 24 日</span>
+        </article>
+        <article class="comment">
+          <span class="cav" style="background:#8c3b24">小</span>
+          <div>
+            <span class="who">小满的读者</span>
+            <p class="txt">我是做在地导览的，把你们城市探索那几期当成备课材料。如果能开放下载路线图就更好了。</p>
+          </div>
+          <span class="when">11 月 22 日</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + NEWS + PARTNERS -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-title">帮助中心与企业动态<small>SUPPORT &amp; UPDATES</small></h2>
+        </div>
+        <p>官方发布、合作与常见问题，一站式了解平台规则与修复进度。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3 style="margin-bottom:.8rem">常见问题</h3>
+          <details>
+            <summary>修复片单的画质标准是什么？</summary>
+            <p>我们以原始素材分辨率与保存状态为基准，结合当代放映设备做适配，目标是在不改变创作意图的前提下尽可能还原细节。所有片目均标注修复周期与参与人员，方便复核。</p>
+          </details>
+          <details>
+            <summary>我家里的老录像带可以寄修吗？</summary>
+            <p>可以。请先通过投稿入口填写素材类型、年份与保存状况，团队会给出是否值得数字化的建议。涉及家庭隐私的素材仅用于本地处理，不会公开展示。</p>
+          </details>
+          <details>
+            <summary>为什么有的视频只提供文字摘要？</summary>
+            <p>部分片目受版权展示范围限制，或内容以文字信息为主，平台会采用摘要与图文索引呈现。重点条目仍保留完整封面与操作按钮，便于收藏与分享。</p>
+          </details>
+          <details>
+            <summary>社区投稿会经过审核吗？</summary>
+            <p>会。官方会核对素材来源与授权情况，再安排编辑建议。审核周期通常为 5 个工作日，未通过也会收到具体原因说明。</p>
+          </details>
+          <details>
+            <summary>如何加入创作者矩阵？</summary>
+            <p>在投稿入口提交作品集与擅长领域即可报名。我们更看重内容是否具体、可核验，以及与修复或在地文化是否有真实连接，不追求更新频率。</p>
+          </details>
+          <details>
+            <summary>平台是否提供下载？</summary>
+            <p>官方发布的部分修复素材与路线图提供有限下载，需在内容页查看授权说明。未经授权的二次分发会被处理，感谢理解。</p>
+          </details>
+        </div>
+        <div>
+          <h3 style="margin-bottom:.8rem">企业动态</h3>
+          <ul class="news-list">
+            <li><time>12/01</time><span>「经典修复特别企划」第 4 批 12 部伦埋片高清重置上线，影迷投票同步开启。</span></li>
+            <li><time>11/27</time><span>官方网站新增创作者档案页，支持按修复、声音、在地文化等领域筛选。</span></li>
+            <li><time>11/20</time><span>与三所高校影像社团达成合作，联合开展胶片保存工作坊。</span></li>
+            <li><time>11/12</time><span>修复组完成《风柜来的人》全片质检，公开 48 页修复日志摘要。</span></li>
+            <li><time>11/05</time><span>社区投稿总量突破 3,000 份，家庭录像数字化指引更新至 2.1 版。</span></li>
+          </ul>
+          <h3 style="margin:1.4rem 0 .8rem">合作品牌与伙伴</h3>
+          <div class="partners">
+            <div class="partner">岛屿映画<span>版权合作</span></div>
+            <div class="partner">南门修复所<span>技术协作</span></div>
+            <div class="partner">旧电视博物馆<span>设备支持</span></div>
+            <div class="partner">巷口书店<span>线下展映</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>台湾电影伦埋片修电视</h3>
+        <p>专注经典电影修复与影像内容创作，以官方网站为窗口，持续运营高品质的垂直社区，陪伴影迷与创作者一起看见时间的力量。</p>
+        <p style="color:#a89686;font-size:.76rem">真实、专业、值得信赖 · 品牌故事持续更新中</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#videos">修复片单</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">影迷评价</a>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#" data-open="submitModal">投稿与报名</a>
+        <a href="#" data-open="shareModal">分享官网</a>
+        <a href="#" data-open="feedbackModal">问题反馈</a>
+      </div>
+      <div>
+        <h3>官方信息</h3>
+        <p style="font-size:.8rem">合作与媒体联络：contact@classicfilm.example<br>社区运营时间：周一至周五 10:00–18:00</p>
+        <p style="font-size:.76rem;color:#a89686">官方网站 · 版权所有 · 持续运营中</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 台湾电影伦埋片修电视 官方网站 版权所有</span>
+      <span>备案号：台ICP备2026001188号 · 内容均为正版授权或官方原创</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- modals -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿与报名</h3>
+    <p>填写以下信息后，官方团队会在 5 个工作日内给出修复建议或创作合作回复。</p>
+    <ul>
+      <li>素材类型：胶片 / 录像带 / 数字文件</li>
+      <li>内容方向：修复委托 / 创作者入驻 / 专题共创</li>
+      <li>请附上 1–3 张素材现状照片或作品链接</li>
+    </ul>
+    <p style="font-size:.8rem;color:var(--muted)">提交即表示同意平台在不泄露隐私的前提下进行内部评估。</p>
+    <button class="btn btn-primary" data-toast="投稿信息已记录（演示）。官方会尽快与你联系。">提交意向</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享台湾电影伦埋片修电视官网</h3>
+    <p>把官方网站与修复片单分享给同好，让更多人看见经典被重新点亮。</p>
+    <div class="share-row">
+      <button data-toast="已生成分享提示（微信）">微信</button>
+      <button data-toast="已生成分享提示（微博）">微博</button>
+      <button data-toast="已生成分享提示（QQ）">QQ</button>
+      <button data-copy>复制官网链接</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="fbTitle">问题反馈</h3>
+    <p>发现字幕错误、画幅标注问题或社区内容异常？请选择问题类型。</p>
+    <ul>
+      <li>画面或声音修复建议</li>
+      <li>字幕与信息标注错误</li>
+      <li>社区内容举报</li>
+      <li>其他使用问题</li>
+    </ul>
+    <button class="btn btn-primary" data-toast="反馈已提交（演示）。感谢你帮助平台变得更好。">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">创作者简介</h3>
+    <p id="authorBody" style="font-size:.88rem;color:#4f4238"></p>
+    <button class="btn btn-ghost" data-close>关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* search feedback */
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var videoItems = Array.prototype.slice.call(document.querySelectorAll('#videoList .vid'));
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      videoItems.forEach(function(v){ v.style.display = ''; });
+      searchFeedback.textContent = '';
+      return;
+    }
+    var hit = 0;
+    videoItems.forEach(function(v){
+      var text = (v.getAttribute('data-keywords') || '') + ' ' + v.textContent;
+      var match = text.toLowerCase().indexOf(q) !== -1;
+      v.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    searchFeedback.textContent = hit ? '找到 ' + hit + ' 条相关视频内容' : '暂未匹配到条目，试试“修复”“显像管”或“九份”';
+  });
+
+  /* like & save */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var span = likeBtn.querySelector('span');
+      if(span){
+        var raw = span.textContent.replace(/[^\d]/g,'');
+        var num = parseInt(raw, 10) || 0;
+        num = liked ? num + 1 : Math.max(0, num - 1);
+        span.textContent = num.toLocaleString('en-US');
+      }
+      if(!likeBtn.querySelector('span')){
+        likeBtn.textContent = liked ? '♥ 已点赞' : '♡ 点赞';
+      }
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到影迷片单' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      copyLink('已复制该视频链接，可分享给同好');
+      return;
+    }
+    if(e.target.closest('[data-copy]')){
+      copyLink('官网链接已复制');
+      return;
+    }
+    var toastBtn = e.target.closest('[data-toast]');
+    if(toastBtn){
+      showToast(toastBtn.getAttribute('data-toast'));
+      closeAllModals();
+      return;
+    }
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){
+      e.preventDefault();
+      var id = openBtn.getAttribute('data-open');
+      var target = document.getElementById(id);
+      if(target){ target.classList.add('show'); }
+      return;
+    }
+    if(e.target.closest('[data-close]') || e.target.classList.contains('modal-mask')){
+      closeAllModals();
+      return;
+    }
+    var authorBtn = e.target.closest('[data-author]');
+    if(authorBtn){
+      var parts = authorBtn.getAttribute('data-author').split('|');
+      document.getElementById('authorTitle').textContent = parts[0];
+      document.getElementById('authorBody').textContent = parts[1];
+      document.getElementById('authorModal').classList.add('show');
+      return;
+    }
+    var replyBtn = e.target.closest('.reply-btn');
+    if(replyBtn){
+      showToast('已展开回复输入框（演示）');
+    }
+  });
+
+  function copyLink(msg){
+    var fake = 'https://classicfilm.example/';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(fake).then(function(){ showToast(msg); }).catch(function(){ showToast('复制失败，请手动复制'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = fake;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast(msg); }
+      catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeAllModals(); }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* stats count-up */
+  var counted = false;
+  function animateStats(){
+    if(counted) return;
+    counted = true;
+    var stats = document.querySelectorAll('.stat b');
+    stats.forEach(function(el){
+      var text = el.textContent;
+      var target = parseFloat(text.replace(/[^\d.]/g,''));
+      if(isNaN(target) || target === 0){ return; }
+      var isDecimal = text.indexOf('.') !== -1;
+      var start = 0;
+      var startTime = null;
+      var duration = 900;
+      function step(ts){
+        if(!startTime) startTime = ts;
+        var p = Math.min(1, (ts - startTime) / duration);
+        var val = start + (target - start) * (1 - Math.pow(1 - p, 3));
+        if(isDecimal){ el.textContent = val.toFixed(1) + text.replace(/[\d.]/g,''); }
+        else{ el.textContent = Math.floor(val).toLocaleString('en-US') + text.replace(/[\d,]/g,''); }
+        if(p < 1){ requestAnimationFrame(step); }
+        else{ el.textContent = text; }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var heroEl = document.querySelector('.hero');
+  if('IntersectionObserver' in window && heroEl){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateStats(); io.disconnect(); }
+      });
+    }, {threshold:.3});
+    io.observe(heroEl);
+  }else{
+    animateStats();
+  }
+})();
+</script>
+</body>
+              </html>
